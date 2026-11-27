@@ -1,0 +1,33 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081426"/>
+      <stop offset="0.55" stop-color="#102B4C"/>
+      <stop offset="1" stop-color="#123C5A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="760" y1="40" x2="1120" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#B9D8F2" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="650" y="-80" width="700" height="500" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="42"/></filter>
+  </defs>
+  <rect width="1200" height="340" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="26" fill="url(#grid)"/>
+  <circle cx="1010" cy="105" r="155" fill="#38BDF8" fill-opacity=".22" filter="url(#blur)"/>
+  <circle cx="1080" cy="290" r="135" fill="#818CF8" fill-opacity=".2" filter="url(#blur)"/>
+  <path d="M790 0L1200 0L1200 340L1010 340C1072 244 1022 157 930 129C867 110 820 66 790 0Z" fill="#FFFFFF" fill-opacity=".025"/>
+  <path d="M865 54L1090 54L1090 279L865 279Z" stroke="url(#accent)" stroke-opacity=".36" stroke-width="1.5"/>
+  <path d="M900 91H1055M900 125H1022M900 159H1040M900 193H1000" stroke="#D9F1FF" stroke-opacity=".5" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="1064" cy="232" r="9" fill="#38BDF8"/>
+  <circle cx="1029" cy="232" r="9" fill="#818CF8"/>
+  <circle cx="994" cy="232" r="9" fill="#A5F3FC"/>
+  <text x="76" y="93" fill="#7DD3FC" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING · BACKEND DEVELOPMENT</text>
+  <text x="72" y="163" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">MD AMIRUDDIN</text>
+  <text x="76" y="207" fill="#D8EAF8" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="500">Senior .NET Developer</text>
+  <text x="76" y="250" fill="#A9C7DF" font-family="Arial, Helvetica, sans-serif" font-size="18">ASP.NET Core  ·  Web API  ·  C#  ·  SQL Server  ·  Enterprise Applications</text>
+  <rect x="76" y="278" width="174" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="76" y="311" fill="#8FAFC9" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2">7+ YEARS BUILDING BUSINESS SOFTWARE</text>
+</svg>
